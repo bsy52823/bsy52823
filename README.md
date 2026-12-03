@@ -30,6 +30,7 @@ FastAPI 서버 구축, DB 설계, 비전 모델(YOLO·OCR) 서빙을 주로 다�
 - DUR 대조 엔진, 허가사항을 쉬운 말로 바꾸는 모듈, SQLite DB 설계
 - 약품명 정답 도달률 **99.1%** · 위험 없는 조합에서 오검출 **0건** · 쉬운 말 생성률 **97.4%**
 - DUR 데이터 중복 구조 압축 (790,684건 → 성분 쌍 346개)
+- 🎬 [시연 영상](https://youtube.com/shorts/FrqCA2PG9XI?feature=share)
 
 ### 👕 [Laundry Care](https://github.com/bsy52823/ai-laundry-guide) — AI 의류 분석 기반 스마트 세탁 가이드
 `졸업작품 I` `2026.1학기` `3인 팀` `Backend · AI` `학술논문 게재`
